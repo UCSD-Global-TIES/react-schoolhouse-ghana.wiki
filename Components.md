@@ -76,4 +76,4 @@ export default ComponentName;
 The easiest way to apply styling is with `makeStyles`, as shown in the "Starter Code" section, e.g.\
 `<ComponentName className={classes.classOne}></ComponentName>`\
 However, if you need to do inline styling, you can do it like so:\
-`style={{ color: "grey", textAlign: "center" }}`
+`<ComponentName style={{ color: "grey", textAlign: "center" }}></ComponentName>`
