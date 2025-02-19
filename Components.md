@@ -10,6 +10,11 @@ You may use the following starter code in your `index.js` file:
 import React from "react";
 import { makeStyles } from "@material-ui/core/styles";
 
+// Example imports
+// import SubComponent from "../SubComponent";
+// import Asset from "../../assets/asset.filext"
+// import {____, ____, ____} from '@material-ui/core';
+
 const useStyles = makeStyles({
 
     // TODO: replace with appropriate classes and styling
