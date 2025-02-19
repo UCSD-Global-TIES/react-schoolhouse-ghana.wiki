@@ -27,7 +27,7 @@ function ComponentName(props) {
     
     return (
         <>
-            <p>TESTING</p>
+            <p className={classes.classOne}>TESTING</p>
         </>
     );
 }
