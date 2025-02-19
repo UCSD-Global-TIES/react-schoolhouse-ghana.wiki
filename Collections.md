@@ -1,1 +1,1 @@
-#
+_If you don't already have it installed, we highly recommend installing and setting up MongoDB Compass, it is a GUI for MongoDB that makes it much easier to work with, setup instructions can be found [here](https://www.mongodb.com/try/download/compass)_
