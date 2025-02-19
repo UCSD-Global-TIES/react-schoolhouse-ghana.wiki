@@ -11,14 +11,15 @@ import React from "react";
 import { makeStyles } from "@material-ui/core/styles";
 
 const useStyles = makeStyles({
-// TODO: replace with appropriate classes and styling
-classOne: {
-    fontSize: '2rem';
-}
-// To use props in styling (example):
-iconContainer:(props) =>({ 
-    display: props.editable ? 'flex' : 'none',
-})
+
+    // TODO: replace with appropriate classes and styling
+    classOne: {
+        fontSize: '2rem';
+    }
+    // To use props in styling (example):
+    iconContainer:(props) =>({ 
+        display: props.editable ? 'flex' : 'none',
+    })
 
 });
 
