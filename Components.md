@@ -49,13 +49,13 @@ If you are importing and using a component in a file outside of the `components`
 ## Passing Props (to a component)
 To pass props to a component, use the prop name within the component opening tag, followed by the desired value: 
 ```
-<Component
+<ComponentName
     propOne = {variable}
     propTwo = {variableTwo}
     fullName = {`${firstName} ${LastName}`}
     boolean = {true}
 >
-</Component>
+</ComponentName>
 ```
 ## Using Props (in a component)
 To use props within a component, make sure to include `props` as a parameter in the component function definition:
@@ -70,3 +70,5 @@ function ComponentName(props) {
 export default ComponentName;
 ```
 ## Styling
+The easiest way to apply styling is with `makeStyles`, as shown in the "Starter Code" section, e.g. `<ComponentName className={classes.classOne}></ComponentName>`
+However, if you need to do inline styling, you can do it like so: `style={{ color: "grey", textAlign: "center" }}`
