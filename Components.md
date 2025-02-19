@@ -13,12 +13,24 @@ import { makeStyles } from "@material-ui/core/styles";
 const useStyles = makeStyles({
 // TODO: replace with appropriate classes and styling
 classOne: {
-     styleOne: '';
+    styleOne: '';
 }
 // To use props in styling (example):
 iconContainer:(props) =>({ 
-     display: display: props.editable ? 'flex' : 'none',
+    display: props.editable ? 'flex' : 'none',
 })
 
 });
+
+function ComponentName(props) {
+    const classes = useStyles();
+    
+    return (
+        <>
+            <p>TESTING</p>
+        </>
+    );
+}
+
+export default ComponentName;
 ```
