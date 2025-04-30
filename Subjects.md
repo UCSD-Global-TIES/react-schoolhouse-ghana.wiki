@@ -25,7 +25,7 @@ client/src/pages/SubjectsPage/SubjectsPage.jsx
 ## Routing Logic
 - The page uses React Router's `useParams()` to extract the `SUBJECT_ID` from the URL.
 - When the page loads, it triggers a fetch request (or similar logic) to retrieve subject-specific data.
-- Resources are displayed using reusable components like `ResourceCard`.
+- Resources are displayed using reusable components.
 
 Example:
 ```jsx
@@ -73,3 +73,4 @@ function SubjectsPage() {
 - ❌ **No loading/error state**: The component does not currently display loading spinners or error messages if the fetch fails.
 - ❌ **Empty state not handled**: If no resources exist for a subject, the page renders a blank section without messaging.
 - ❌ **Missing subject title**: The subject name is not retrieved/displayed from the backend, only the `SUBJECT_ID` is shown.
+- ❌ **Incorrect schoolwide annoucements**: Schoolwide annoucements section display subjects announcements.
