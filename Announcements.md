@@ -29,3 +29,8 @@ user | object | The user object containing role information.
 <p>The <code inline="">AnnouncementCard</code> and <code inline="">AnnouncementViewer</code> components work together to provide an interface for viewing and managing announcements. Admins and teachers have additional privileges for editing and deleting announcements.</p>
 </body>
 </html>
+
+---
+
+## Found Bugs
+- ❌ **Max 5 Announcements Displayed**: At most 5 announcements displayed. To view newer announcements, must delete the older ones.
